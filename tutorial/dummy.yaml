@@ -1,0 +1,16 @@
+- name: dummy
+  description: execute dummy steps
+  environment:
+    foo: gfoo
+    bar: gbar
+  changes:
+    - base.Dummy:
+      - environment:
+        bar: lbar
+        baz: lbaz
+      - dump: bar baz
+      - dump: norfy
+    - base.Shell:
+      - shell: pwd
+      - shell: ls -l
+      - shell: whoami

@@ -1,0 +1,7 @@
+*.py[~co]
+.tox
+*egg-info
+target
+.coverage
+*.swp
+modules
